@@ -1,7 +1,10 @@
 <footer id="contact">
   <div class="wrap">
     <div class="eyebrow">{{ site.data.site.contact.eyebrow }}</div>
-    <h2 class="contact-cta">{{ site.data.site.contact.cta }}</h2>
+    <div class="contact-head">
+      <h2 class="contact-cta">{{ site.data.site.contact.cta }}</h2>
+      <img class="contact-signature" src="{{ '/assets/images/signature.png' | relative_url }}" width="640" height="221" alt="Julio C. Fausto’s signature" loading="lazy" decoding="async">
+    </div>
     <div class="contact-links">
       {% for link in site.data.site.contact.links %}
         {% if link.url contains 'mailto:' or link.url contains '://' %}
