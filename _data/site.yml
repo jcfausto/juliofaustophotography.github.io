@@ -11,9 +11,6 @@ nav:
   - label: Field Notes
     url: /field-notes/
     layouts: [field-notes, field-note]
-  - label: Prints
-    url: /prints/
-    layouts: [prints]
   - label: About
     url: /about/
     layouts: [about]

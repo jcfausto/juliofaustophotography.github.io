@@ -741,6 +741,62 @@
   base: /assets/images/variants/woodlands-and-landscapes/20250421-A7307725
   widths: [480, 1200, 1500]
   source_is_largest: true
+"/assets/images/photography/woodlands-and-landscapes/20261031-A310801-2.jpg":
+  width: 2000
+  height: 1500
+  orientation: landscape
+  base: /assets/images/variants/woodlands-and-landscapes/20261031-A310801-2
+  widths: [480, 1200, 2000]
+  source_is_largest: true
+"/assets/images/photography/woodlands-and-landscapes/20261031-A310843-2.jpg":
+  width: 1500
+  height: 2000
+  orientation: portrait
+  base: /assets/images/variants/woodlands-and-landscapes/20261031-A310843-2
+  widths: [480, 1200, 1500]
+  source_is_largest: true
+"/assets/images/photography/woodlands-and-landscapes/20261204-C040999.jpg":
+  width: 2000
+  height: 1500
+  orientation: landscape
+  base: /assets/images/variants/woodlands-and-landscapes/20261204-C040999
+  widths: [480, 1200, 2000]
+  source_is_largest: true
+"/assets/images/photography/woodlands-and-landscapes/20261204-C041008.jpg":
+  width: 2000
+  height: 1500
+  orientation: landscape
+  base: /assets/images/variants/woodlands-and-landscapes/20261204-C041008
+  widths: [480, 1200, 2000]
+  source_is_largest: true
+"/assets/images/photography/woodlands-and-landscapes/20261204-C041015.jpg":
+  width: 2000
+  height: 1500
+  orientation: landscape
+  base: /assets/images/variants/woodlands-and-landscapes/20261204-C041015
+  widths: [480, 1200, 2000]
+  source_is_largest: true
+"/assets/images/photography/woodlands-and-landscapes/20261204-C041030.jpg":
+  width: 2000
+  height: 1500
+  orientation: landscape
+  base: /assets/images/variants/woodlands-and-landscapes/20261204-C041030
+  widths: [480, 1200, 2000]
+  source_is_largest: true
+"/assets/images/photography/woodlands-and-landscapes/20261204-C041047.jpg":
+  width: 1500
+  height: 2000
+  orientation: portrait
+  base: /assets/images/variants/woodlands-and-landscapes/20261204-C041047
+  widths: [480, 1200, 1500]
+  source_is_largest: true
+"/assets/images/photography/woodlands-and-landscapes/20261204-C041056.jpg":
+  width: 2000
+  height: 1500
+  orientation: landscape
+  base: /assets/images/variants/woodlands-and-landscapes/20261204-C041056
+  widths: [480, 1200, 2000]
+  source_is_largest: true
 "/assets/images/photography/woodlands-and-landscapes/IMG_0324_IMBITUBA_BRAZIL_FEB_2024_BEACH_BLUE_SKY.jpg":
   width: 1500
   height: 1125

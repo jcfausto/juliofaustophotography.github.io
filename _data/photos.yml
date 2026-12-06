@@ -1,3 +1,43 @@
+- src: /assets/images/photography/woodlands-and-landscapes/20261204-C040999.jpg
+  alt: "Beech trunks and a stripped tree in a leaf-covered forest"
+  caption: "Grunewald, Berlin"
+  collection: woodlands-and-landscapes
+
+- src: /assets/images/photography/woodlands-and-landscapes/20261204-C041008.jpg
+  alt: "Moss-covered fallen trunks among bare trees"
+  caption: "Grunewald, Berlin"
+  collection: woodlands-and-landscapes
+
+- src: /assets/images/photography/woodlands-and-landscapes/20261204-C041015.jpg
+  alt: "Mossy forked trunk over a carpet of brown leaves"
+  caption: "Grunewald, Berlin"
+  collection: woodlands-and-landscapes
+
+- src: /assets/images/photography/woodlands-and-landscapes/20261204-C041030.jpg
+  alt: "Green-barked trees in fog above fallen leaves"
+  caption: "Grunewald, Berlin"
+  collection: woodlands-and-landscapes
+
+- src: /assets/images/photography/woodlands-and-landscapes/20261204-C041047.jpg
+  alt: "Ancient mossy oak in the fog"
+  caption: "Grunewald, Berlin"
+  collection: woodlands-and-landscapes
+
+- src: /assets/images/photography/woodlands-and-landscapes/20261204-C041056.jpg
+  alt: "Splintered fallen trunk beside a standing tree in the fog"
+  caption: "Grunewald, Berlin"
+  collection: woodlands-and-landscapes
+
+- src: /assets/images/photography/woodlands-and-landscapes/20261031-A310801-2.jpg
+  alt: "Broken tree trunk among yellow autumn leaves"
+  caption: "Autumn woodland"
+  collection: woodlands-and-landscapes
+
+- src: /assets/images/photography/woodlands-and-landscapes/20261031-A310843-2.jpg
+  alt: "Mossy oak beside a leaf-covered path"
+  caption: "Autumn woodland"
+  collection: woodlands-and-landscapes
+
 - src: /assets/images/photography/woodlands-and-landscapes/20240928-A7303981-HDR-JULIOFAUSTOPHOTOGRAPHY-GALLERY-TUSCANY.jpg
   alt: "Tuscany hills at golden hour"
   caption: "Tuscany, Italy"
@@ -22,13 +62,6 @@
   class: p3
   print:
     id: woodland-cabin-denmark
-
-- src: /assets/images/photography/woodlands-and-landscapes/20240928-A7303981-HDR-Watermarked.jpg
-  alt: "Tuscan hills, HDR"
-  caption: "Tuscan hills, HDR"
-  collection: woodlands-and-landscapes
-  featured: true
-  class: p4
 
 - src: /assets/images/photography/woodlands-and-landscapes/IMG_0324_IMBITUBA_BRAZIL_FEB_2024_BEACH_BLUE_SKY.jpg
   alt: "Beach with blue sky in Imbituba, Brazil"

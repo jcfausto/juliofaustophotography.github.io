@@ -462,6 +462,11 @@ and `/.well-known/tdmrep.json` (TDMRep), alongside the AI crawler rules in
 
 ## Prints
 
+The prints page is currently hidden: `prints.md` has `published: false` and
+the "Prints" entry is removed from `nav` in `_data/site.yml`. To bring it
+back, delete that line and restore the nav entry (`url: /prints/`,
+`layouts: [prints]`). All print data stays in place.
+
 To make a portfolio photo printable, add a `print` block to its entry in
 `_data/photos.yml`:
 
